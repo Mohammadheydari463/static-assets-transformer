@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/assets/render/:slug*", "destination": "/api/engine" }
+  ],
+  "trailingSlash": false
+}

@@ -1,0 +1,9 @@
+{
+  "name": "static-assets-transformer",
+  "version": "1.0.4",
+  "private": true,
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
